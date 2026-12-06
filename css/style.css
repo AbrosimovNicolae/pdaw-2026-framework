@@ -1,0 +1,180 @@
+
+/* Setări generale */
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+span {
+    color: #e63946;
+}
+
+.section {
+    padding: 70px 0;
+}
+
+h2 {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+/* Meniu */
+
+.navbar {
+    background: #080808;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #e63946 !important;
+}
+
+
+/* Pagina principală */
+
+.hero {
+    padding: 160px 0;
+    background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #ddd;
+    margin: 20px 0;
+}
+
+
+/* Despre noi */
+
+#about p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+
+/* Servicii */
+
+.services {
+    background: #1b1b1b;
+}
+
+.service-card {
+    background: #252525;
+    padding: 30px 15px;
+    border-radius: 8px;
+    height: 100%;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    background: #303030;
+}
+
+.service-card i {
+    color: #e63946;
+    font-size: 35px;
+}
+
+.service-card h5 {
+    margin: 15px 0;
+}
+
+.service-card p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+
+/* Formular */
+
+.booking-form {
+    max-width: 550px;
+    background: #202020;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-control, .form-select {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.form-control:focus, .form-select:focus {
+    background: #333;
+    color: white;
+    border-color: #e63946;
+    box-shadow: none;
+}
+
+.form-select option {
+    background: #333;
+    color: white;
+}
+
+#message {
+    color: #42d392;
+}
+
+
+/* Contact */
+
+.contact {
+    background: #1b1b1b;
+}
+
+.contact p {
+    color: #bbb;
+    margin: 15px 0;
+}
+
+.contact i {
+    color: #e63946;
+    margin-right: 8px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        padding: 120px 0;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+}

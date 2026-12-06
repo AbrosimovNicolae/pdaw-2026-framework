@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTOCARE - Service Auto</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS propriu -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- MENIU -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+            AUTO<span>CARE</span>
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Acasă</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">Despre noi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Servicii</a></li>
+                <li class="nav-item"><a class="nav-link" href="#booking">Programare</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ACASĂ -->
+<section id="home" class="hero text-center">
+    <div class="container">
+        <h1>Service Auto <span>AUTOCARE</span></h1>
+
+        <p>Profesionalism și grijă pentru automobilul tău!</p>
+
+        <a href="#booking" class="btn btn-danger">
+            Programează-te
+        </a>
+    </div>
+</section>
+
+
+<!-- DESPRE NOI -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80"
+                     class="img-fluid rounded" alt="Service auto">
+            </div>
+
+            <div class="col-md-6">
+                <h2>Despre <span>noi</span></h2>
+
+                <p>
+                    AUTOCARE este un service auto modern, specializat
+                    în întreținerea și repararea automobilelor.
+                    Oferim servicii de calitate, echipamente moderne
+                    și personal calificat.
+                </p>
+
+                <p>
+                    Scopul nostru este să oferim siguranță și
+                    încredere fiecărui client.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICII -->
+<section id="services" class="section services">
+    <div class="container text-center">
+
+        <h2>Serviciile <span>noastre</span></h2>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <i class="bi bi-tools"></i>
+                    <h5>Reparații auto</h5>
+                    <p>Repararea defecțiunilor mecanice.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <i class="bi bi-cpu"></i>
+                    <h5>Diagnoză</h5>
+                    <p>Verificarea computerizată a mașinii.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <i class="bi bi-droplet"></i>
+                    <h5>Schimb ulei</h5>
+                    <p>Înlocuirea uleiului și filtrelor.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <i class="bi bi-disc"></i>
+                    <h5>Frâne</h5>
+                    <p>Verificarea sistemului de frânare.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROGRAMARE -->
+<section id="booking" class="section">
+    <div class="container">
+
+        <h2 class="text-center">Programare <span>online</span></h2>
+
+        <form id="bookingForm" class="booking-form mx-auto mt-4">
+
+            <label>Nume și prenume</label>
+            <input type="text" id="name" class="form-control mb-3" required>
+
+            <label>Telefon</label>
+            <input type="tel" id="phone" class="form-control mb-3" required>
+
+            <label>Automobil</label>
+            <input type="text" id="car" class="form-control mb-3" required>
+
+            <label>Serviciu solicitat</label>
+            <select id="service" class="form-select mb-3" required>
+                <option value="">Alege serviciul</option>
+                <option>Reparații auto</option>
+                <option>Diagnoză</option>
+                <option>Schimb ulei</option>
+                <option>Frâne</option>
+            </select>
+
+            <label>Data programării</label>
+            <input type="date" id="date" class="form-control mb-3" required>
+
+            <button type="submit" class="btn btn-danger w-100">
+                Trimite programarea
+            </button>
+
+            <p id="message" class="mt-3"></p>
+        </form>
+
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact text-center">
+    <div class="container">
+
+        <h2>Contactează-<span>ne</span></h2>
+
+        <p><i class="bi bi-geo-alt"></i> Bălți, Republica Moldova</p>
+        <p><i class="bi bi-telephone"></i> +373 600 00 000</p>
+        <p><i class="bi bi-envelope"></i> contact@autocare.md</p>
+
+        <p>Program: Luni - Sâmbătă, 09:00 - 18:00</p>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 AUTOCARE. Toate drepturile rezervate.</p>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript propriu -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
